@@ -1,0 +1,22 @@
+.pratice {
+    background-color: grey;
+    padding: 1%;
+    margin-top: 5%;
+    overflow: visible;
+}
+
+.pratice-content {
+    background-color: red;
+    padding: 1%;
+}
+
+.pratice-heading {
+    text-align: center;
+}
+
+.pratice-heading h2,
+.pratice-heading h4,
+.pratice-heading p {
+    margin: 0;
+    padding: 0;
+}

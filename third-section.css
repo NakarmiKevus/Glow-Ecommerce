@@ -1,0 +1,118 @@
+.third-section {
+    /* background-color: grey; */
+    padding: 1%;
+    margin-top: 5%;
+}
+
+.third-content {
+    /* background-color: red; */
+    padding: 1%;
+}
+
+.third-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 5%;
+    padding-right: 5%;
+}
+
+.third-heading-left {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 32px;
+}
+
+.third-heading-left h2 {
+    font-size: 48px;
+    font-weight: 500;
+    letter-spacing: -2%;
+}
+
+.skin-care {
+    display: flex;
+    gap: 32px;
+}
+
+.products {
+    /* background-color: greenyellow; */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    width: 100%;
+    justify-content: space-around;
+    padding: 0 5%;
+}
+
+.first-product,
+.second-product,
+.third-product {
+    background-color: hsl(0, 0%, 95%, 1);
+    border-radius: 34px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 15px;
+}
+
+.first-product h4,
+.second-product h4,
+.third-product h4 {
+    padding-right: 30%;
+    margin: 0;
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: -2%;
+}
+
+.first-product-img,
+.second-product-img,
+.third-product-img {
+    /* background-color: rgb(26, 26, 26, .2); */
+    text-align: center;
+    margin-bottom: 5%;
+    width: 100%;
+    height: 100%;
+}
+
+.first-product-desc,
+.second-product-desc,
+.third-product-desc {
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.first-product-desc h3,
+.second-product-desc h3,
+.third-product-desc h3 {
+    font-size: 32px;
+    font-weight: 500;
+    letter-spacing: -2%;
+    margin: 0;
+    padding: 0;
+}
+
+.get-now {
+    background-color: hsl(172, 60%, 19%, 1);
+    padding: 8px 16px;
+    border-radius: 24px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.get-now p {
+    color: hsl(0, 0%, 100%, 1);
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+}
+
+.get-now:hover {
+    cursor: pointer;
+    scale: 1.2;
+    transition: all .6s;
+}

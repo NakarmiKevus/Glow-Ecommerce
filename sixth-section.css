@@ -1,0 +1,71 @@
+.sixth-section {
+    /* background-color: grey; */
+    padding: 1%;
+    margin-top: 10%;
+}
+
+.sixth-content {
+    /* background-color: red; */
+    padding: 5%;
+}
+
+.help-container {
+    background: linear-gradient(to right, #13302C, #3B9689);
+    display: flex;
+    padding: 2%;
+    border-radius: 32px;
+    position: relative;
+}
+
+.help {
+    /* background-color: rebeccapurple; */
+    color: white;
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    padding: 0 5% 0 2%;
+    margin-bottom: 5%;
+}
+
+.help h2 {
+    font-size: 48px;
+    font-weight: 400;
+    letter-spacing: -2%;
+    margin: 0;
+    padding: 0;
+}
+
+.help h4 {
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.help-btn {
+    background-color: white;
+    border-radius: 32px;
+    max-width: fit-content;
+    padding: 0 10px;
+}
+
+.help-btn p {
+    color: black;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.help-img svg {
+    position: absolute;
+    /* background-color: red; */
+    top: -32%;
+    right: 1%;
+}
+
+.help-btn:hover {
+    background: linear-gradient(to right, #13302C, #3B9689);
+    scale: 1.2;
+    cursor: pointer;
+}
+
+.help-btn:hover p {
+    color: white;
+}

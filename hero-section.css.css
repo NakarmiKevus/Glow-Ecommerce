@@ -1,0 +1,117 @@
+.hero-section {
+    /* background-color: grey; */
+    padding: 1%;
+}
+
+.main-container {
+    /* background-color: red; */
+    padding: 1%;
+    display: block;
+    height: 1040px;
+    position: relative;
+}
+
+.main-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 50px;
+}
+
+.main-content {
+    /* background-color: rgb(164, 228, 67, .7); */
+    position: absolute;
+    color: hsl(0, 0%, 100%, 1);
+    top: 25%;
+    left: 5%;
+}
+
+.main-content h6 {
+    font-weight: 500;
+    letter-spacing: -2%;
+    line-height: 120%;
+}
+
+.main-content h1 {
+    font-family: "Cormorant", serif;
+    font-size: 96px;
+    font-weight: 600;
+    letter-spacing: -2%;
+    line-height: 92px;
+    padding: 0;
+    margin: 0;
+}
+
+.main-content p {
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: -2%;
+    line-height: 28px;
+    margin-top: 5%;
+}
+
+.btns {
+    /* background-color: red; */
+    width: 90%;
+    color: white;
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    top: 75%;
+    left: 5%;
+    align-items: center;
+}
+
+.treatment,
+.discover,
+.clients {
+    border-radius: 42px;
+    margin: 0;
+    padding: 0 10px;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: bl ur(20px);
+    box-shadow: 0 1px 12px rgba(0, 0, 0, 0.25);
+    border-top: 1px solid beige;
+    border-bottom: 1px solid beige;
+}
+
+.treatment p,
+.discover p,
+.clients p {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.treatment {
+    background-color: white;
+    color: black;
+}
+
+.discover {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 1%;
+}
+
+.clients {
+    padding: 5px 15px;
+    display: flex;
+    gap: 15px;
+    margin-left: 50%;
+}
+
+.treatment:hover {
+    color: white;
+    background: linear-gradient(to right, #13302C, #3B9689);
+    cursor: pointer;
+    scale: 1.1;
+}
+
+.discover:hover {
+    color: white;
+    background: linear-gradient(to right, #13302C, #3B9689);
+    cursor: pointer;
+    scale: 1.1;
+}

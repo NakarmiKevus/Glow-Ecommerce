@@ -1,0 +1,71 @@
+.seventh-section {
+    /* background-color: grey; */
+    padding: 1%;
+}
+
+.seventh-content {
+    /* background-color: red; */
+    padding: 1%;
+}
+
+.follow {
+    background-color: #F4F4F4;
+    border-radius: 32px;
+    padding: 2% 5% 0 3%;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.follow-content {
+    width: 50%;
+    /* background-color: red; */
+}
+
+.follow-content h2 {
+    font-size: 64px;
+    font-weight: 400;
+    letter-spacing: -2%;
+}
+
+.follow-page {
+    display: flex;
+    gap: 32px;
+    margin-bottom: 15%;
+}
+
+.follow-page p {
+    color: #4B5563;
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: -2%;
+}
+
+.terms {
+    display: flex;
+    gap: 32px;
+    align-self: flex-end;
+    margin-bottom: 3%;
+}
+
+.terms p {
+    color: #4B5563;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: -2%;
+}
+
+.follow-img {
+    /* background-color: blue; */
+    width: cover;
+    position: absolute;
+    top: -3%;
+    right: 8%;
+}
+
+
+.follow-icon {
+    /* background-color: green;  */
+    align-self: flex-end;
+    margin-bottom: 3%;
+}
